@@ -33,8 +33,9 @@ const projects = defineCollection({
       year: z.number().int().min(2020),
       /** Main technologies, in the order a reader would recognise them */
       stack: z.array(z.string()).min(1),
-      /** Public source code, if any */
-      source: z.url().optional(),
+      /** Public source code, or "on request" when the repository is private. Never put a
+          private repository's address here: visitors would get a 404. */
+      source: z.union([z.url(), z.literal('on request')]).optional(),
       /** The case study's <title> and meta description */
       seo: z.object({
         title: z.string(),

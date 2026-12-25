@@ -312,10 +312,11 @@ Study for *specific* things (listed next to each) — do not copy any site whole
 **Homepage order:** hero, then numbered sections 01 Selected work, 02 Services, 03 Kind words, 04 Contact. Numbers come from page order, so they renumber themselves when a section is added or removed (Kind words drops out, and Contact becomes 03, if there are no testimonials). The homepage has no How I work, Details (spec sheet) or About section: How I work and prices live on /services (prices also on the local pages), and About is its own page at /about. In-person wording ("in person in and around Armidale") lives on /services, /contact and the local pages; the homepage names Armidale once, in the hero lede.
 
 1. **Hero** — one plain sentence of what Calvin does + who for. e.g. *"Frontend developer in Armidale building fast websites and web apps for businesses across Australia."* Two CTAs: **See work** / **Get a quote**. Let type + one strong detail carry it. Hero content must render without JS and without an entrance animation.
-2. **Selected work** — the centrepiece. Three projects, each with its own case-study page:
+2. **Selected work** — the centrepiece. Four projects, each with its own case-study page:
    - **LenBuild** (lenbuild.com) — client website, custom home builder, Guyra NSW. Use an optimised screenshot, **not a live iframe**.
    - **Fuel Finder** (nsw-fuel-finder.netlify.app) — live NSW & ACT fuel prices, cheapest first, list + map, four months of price history. Shows the apps & integrations offer. Label it **"In progress"**.
    - **Patchbay** (patchbay-tools.netlify.app) — developer toolbox that runs entirely in your browser. Shown as a project only (see Section 7).
+   - **BallBattle** (battle-ball.netlify.app) — browser strategy game, a side project. The repository is private: `source: on request` shows "Private, on request" linked to the page's Contact section. Never link or name the repository.
    Each: screenshot, type of work, problem → what was built → result. No invented metrics.
 3. **Services** — split into *Websites* and *Apps & integrations*. Keep current pricing unless told otherwise: Starter from $600, Professional from $1,125, Custom/contract quoted; extras $150/page, monthly support $80/mo, annual $800/yr.
 4. **How I work** (on /services, not the homepage) — short numbered process. Emphasise working directly with the developer, no agency layers.
