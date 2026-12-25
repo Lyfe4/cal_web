@@ -58,6 +58,14 @@ const sections = splitCaseSections(project.rendered?.html ?? '', headings);
 const galleryFor = (id: string) => project.data.gallery.filter((shot) => shot.section === id);
 const kindWords = testimonials.filter((t) => t.project === project.data.slug);
 
+// A private repository has nothing to link to, so it points at this page's Contact section
+const sourceFact = (value: typeof source): Fact[] => {
+  if (!value) return [];
+  if (value === 'on request')
+    return [{ label: 'Source', value: 'Private, on request', href: '#contact' }];
+  return [{ label: 'Source', value: value.replace(/^https:\/\//, ''), href: value }];
+};
+
 const facts: Fact[] = [
   ...(client ? [{ label: 'Client', value: client }] : []),
   { label: 'Type', value: type },
@@ -66,7 +74,7 @@ const facts: Fact[] = [
   { label: 'Status', status },
   ...(maintained ? [{ label: 'Maintenance', value: 'Ongoing' }] : []),
   { label: 'Live site', value: displayHost(url), href: url },
-  ...(source ? [{ label: 'Source', value: source.replace(/^https:\/\//, ''), href: source }] : []),
+  ...sourceFact(source),
 ];
 
 const pageUrl = new URL(projectPath(project), siteUrl).href;
